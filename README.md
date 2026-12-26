@@ -16,6 +16,8 @@ We prove that every closed simply connected smooth 4-manifold that is not spin, 
 - `paper/nonspin_exotic_twins_v1.tex`: its LaTeX source.
 - `SHA256SUMS`: checksums of the files.
 
+Earlier versions remain available at their tags.
+
 ## License
 
 - The paper (`paper/`): Copyright (C) Dave Goel 2026–now. All rights reserved.
